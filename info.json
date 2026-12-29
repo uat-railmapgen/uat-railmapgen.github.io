@@ -1,6 +1,6 @@
 {
   "component": "railmapgen.github.io",
-  "version": "3.2.59",
+  "version": "3.2.59.#451-pwa-vertical-overflow.bc74526",
   "environment": "UAT",
   "instance": "GitHub"
 }
